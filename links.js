@@ -200,10 +200,10 @@ const sections = [
                 ip: "http://192.168.20.254:3073/"
             },
             {
-                name: "Excalidraw",
+                name: "Excalidash",
                 icon: "✏️",
-                dns: "https://excalidraw.davor.in.rs/",
-                ip: "http://192.168.20.254:4002/"
+                dns: "https://crtaj.davor.in.rs/",
+                ip: "http://192.168.20.254:46767/"
             },
             {
                 name: "Trip",
