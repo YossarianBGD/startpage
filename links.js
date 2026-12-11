@@ -244,6 +244,7 @@ const sections = [
             {
                 name: "Cloudflared",
                 icon: "☁️",
+                dns: "https://tunel.davor.in.rs/",
                 ip: "http://192.168.20.254:14333/"
             }
         ]
