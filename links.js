@@ -236,16 +236,10 @@ const sections = [
                 ip: "http://192.168.20.254:3000/"
             },
             {
-                name: "Dockhand",
+                name: "Arcane",
                 icon: "🐋",
-                dns: "https://dockhand.davor.in.rs/",
-                ip: "http://192.168.20.254:3005/"
-            },
-            {
-                name: "Cloudflared",
-                icon: "☁️",
-                dns: "https://tunel.davor.in.rs/",
-                ip: "http://192.168.20.254:14333/"
+                dns: "https://arcane.davor.in.rs/",
+                ip: "http://192.168.20.254:3552/"
             }
         ]
     }
