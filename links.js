@@ -212,6 +212,12 @@ const sections = [
                 ip: "https://192.168.20.254:48081/"
             },
             {
+                name: "Stirling PDF",
+                icon: "📖",
+                dns: "https://pdf.davor.in.rs/",
+                ip: "http://192.168.20.254:58085/"
+            },
+            {
                 name: "Wake On Lan",
                 icon: "🛌",
                 dns: "https://wol.davor.in.rs/",
