@@ -188,6 +188,11 @@ const sections = [
                 dns: "https://paperless.davor.in.rs/"
             },
             {
+                name: "Calibre-web Automated",
+                icon: "📖",
+                dns: "https://calibre.davor.in.rs/"
+            },
+            {
                 name: "Anchor (notes)",
                 icon: "📝",
                 dns: "https://notes.davor.in.rs/",
