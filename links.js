@@ -190,7 +190,8 @@ const sections = [
             {
                 name: "Calibre-web Automated",
                 icon: "📖",
-                dns: "https://calibre.davor.in.rs/"
+                dns: "https://calibre.davor.in.rs/",
+                ip: "http://192.168.20.254:38083/"
             },
             {
                 name: "Anchor (notes)",
